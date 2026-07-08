@@ -1,10 +1,3 @@
-Here is a clean **Markdown report file** for your Fawn machine.
-
-You can copy-paste directly into a `.md` file.
-
----
-
-````md
 # Fawn - HTB Writeup
 
 ## Objective
